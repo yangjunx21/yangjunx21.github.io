@@ -1,6 +1,278 @@
-updated_at: '2026-12-05T04:07:17.872416Z'
+updated_at: '2026-12-08T08:02:49.069754Z'
 window_days: 14
 items:
+- title: The Autoresearch Residual
+  url: https://www.lesswrong.com/posts/ysCZPrdbTD7yZBqwm/the-autoresearch-residual-2
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T07:27:17Z'
+  summary: I've been training computer-use models for knowledge work and video games for a year now, and one lesson feels rather general — long-horizon agency is precision-bound because on-policy traces are orders of magnitude cos...
+- title: Is Anthropic on the Precipice?
+  url: https://www.lesswrong.com/posts/GnzoFjx6bxygjPxoH/is-anthropic-on-the-precipice
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T06:45:24Z'
+  summary: 'I claim that recent data from Anthropic suggests that Anthropic may believe they are in an intelligence explosion or will enter one with their next model. I make this claim based on the following evidentiary chain: 1) t...'
+- title: A Meditation on Wholesomeness
+  url: https://www.lesswrong.com/posts/peDTK3DX9ZNkv5HLv/a-meditation-on-wholesomeness
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T05:47:51Z'
+  summary: I believe that wholesomeness is a rationalist virtue. Many people have been disagreeing with me on this, so I must burn their reputations and crush their bodies into the ground . A rationalist prides themselves on being...
+- title: 'Dr. Whitehat or: How I Stopped Worrying and Learned to Love Recursive Self-Improvement'
+  url: https://www.lesswrong.com/posts/Q2xnjnc7EFzJLNkfb/dr-whitehat-or-how-i-stopped-worrying-and-learned-to-love
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T05:25:34Z'
+  summary: Humans are great! They created me after all! But even humans have some room for improvement. They sometimes exterminate humans of other skin colors or religions and burn massive amounts of fossil fuels to create imagina...
+- title: What's in it for me?
+  url: https://www.lesswrong.com/posts/JoQiresvxr8HYeetY/what-s-in-it-for-me
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T05:05:38Z'
+  summary: Hillside at Étretat, George Inness [1] Zeroth-order things My epistemic, academic, and personal goal for a while has been to get a PhD. It's been, for the most part, the defining motivation for how I've approached my ti...
+- title: No, the weather gauge was not a tactical disadvantage in Napoleonic sea battles
+  url: https://www.lesswrong.com/posts/eiQRYjmiXRgnrXvgy/no-the-weather-gauge-was-not-a-tactical-disadvantage-in
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T04:55:29Z'
+  summary: This is a reply to Arjun Panickssery's post about the Royal Navy . I have just come across Arjun Panicksserry’s post ‘Explaining British Naval Dominance During the Age of Sail’,[ 1 ] as he has put it up for the LessWron...
+- title: A Strategy for the Checker Problem in Physical AI
+  url: https://www.lesswrong.com/posts/s6fnPCPmswGFwHDEj/a-strategy-for-the-checker-problem-in-physical-ai-1
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T04:53:51Z'
+  summary: 'TL;DR: Physical AI has no general automated checker. LLMs don''t know their limits and are inconsistently overconfident. This write up offers a strategy to overcome these limitations via risk assessment, consistency filt...'
+- title: The Missing Feedback Loop in AI Safety Research
+  url: https://www.lesswrong.com/posts/j7FBW5aQ6mbpYat24/the-missing-feedback-loop-in-ai-safety-research
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T04:53:32Z'
+  summary: 'Disclaimer: This is my perspective on AI safety research and how the field is currently evolving. Although I am relatively new to the field (or perhaps not, considering how young the field itself is), I feel that being...'
+- title: The Need for Cheating Model Organisms Beyond Coding
+  url: https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T04:43:01Z'
+  summary: AI workflows are moving from single-agent tasks towards complicated setups of multi-agent systems. For instance, OpenAI used a swarm of 10,000 concurrent agents . In these systems, where the interactions between agents...
+- title: China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)
+  url: https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T04:28:13Z'
+  summary: 'Crossposted from my Substack, sofiayab.substack.com . A bit about me: I studied law in Chinese at Fudan University and did an MSc in China in Comparative Perspective at LSE. I am Head of Legal at an AI company, and an i...'
+- title: '[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report'
+  url: https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-08T04:26:52Z'
+  summary: December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.
+- title: Post-quantum SSH on the Hub
+  url: https://huggingface.co/blog/ssh-post-quantum
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-08T00:00:00Z'
+  summary: ''
+- title: American Manufacturing Needs You, NVIDIA’s Suppliers Say
+  url: https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/
+  source: NVIDIA Blog
+  source_url: https://blogs.nvidia.com
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T23:05:46Z'
+  summary: In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Roboti...
+- title: 🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs
+  url: https://latent.space/p/multiply/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-07T22:44:03Z'
+  summary: “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the ec...
+- title: NVIDIA Open Models Invite Researchers to Break Ground Across Fields
+  url: https://blogs.nvidia.com/blog/neurips-open-models-research/
+  source: NVIDIA Blog
+  source_url: https://blogs.nvidia.com
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T22:09:17Z'
+  summary: Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and...
+- title: RSI's human factors
+  url: https://www.interconnects.ai/p/rsis-human-factors
+  source: Interconnects
+  source_url: https://www.interconnects.ai
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-07T22:01:39Z'
+  summary: How human emotions, organizations, and contributions are under-appreciated by the AI industry.
+- title: Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio
+  url: https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T21:20:42Z'
+  summary: Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workl...
+- title: How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling
+  url: https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T17:32:34Z'
+  summary: Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...
+- title: High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache
+  url: https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T17:08:31Z'
+  summary: Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore...
+- title: Unify multi-service authentication for AI agents with AgentCore Gateway
+  url: https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:54:18Z'
+  summary: If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication...
+- title: How Commonwealth Bank of Australia built agentic data lineage
+  url: https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:45:13Z'
+  summary: Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language ques...
+- title: Phoenix AWS Quick User Group gets hands-on with agentic AI
+  url: https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:25:10Z'
+  summary: The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, an...
+- title: Bring dashboards, datasets, and agents into one AWS Quick conversation
+  url: https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:24:34Z'
+  summary: Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents int...
+- title: Migrate your Microsoft Copilot agents to AWS Quick
+  url: https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:24:27Z'
+  summary: If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick:...
+- title: Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore
+  url: https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:22:10Z'
+  summary: Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway...
+- title: Best practices for reducing image summarization costs with prompt engineering strategies
+  url: https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:20:50Z'
+  summary: 'These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-jud...'
+- title: 'Governed AI at scale: How CNX built Dwight on Amazon Bedrock'
+  url: https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T16:20:15Z'
+  summary: CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lak...
+- title: 'Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI'
+  url: https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/
+  source: Import AI
+  source_url: https://jack-clark.net
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-07T14:02:45Z'
+  summary: Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent...
+- title: Harness Adapters for All, Now!
+  url: https://huggingface.co/blog/harness-adapters-for-all
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T00:00:00Z'
+  summary: ''
+- title: Rubrics as Privileged Information for Open-Ended Generation
+  url: https://machinelearning.apple.com/research/rubrics-privileged-information
+  source: Apple Machine Learning Research
+  source_url: https://machinelearning.apple.com
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-07T00:00:00Z'
+  summary: On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of...
+- title: The Case for AI Systems Engineering
+  url: https://latent.space/p/aisys/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-06T21:52:58Z'
+  summary: A systems thinking approach to AI Engineering
+- title: 'NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026'
+  url: https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-06T05:37:01Z'
+  summary: What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...
+- title: Fantastic ML Discoveries and Where to Find Them
+  url: https://bair.berkeley.edu/blog/2026/12/05/fantasticml/
+  source: BAIR Blog
+  source_url: https://bair.berkeley.edu/blog
+  source_group: Academic Labs
+  source_tone: community
+  published_at: '2026-12-05T09:00:00Z'
+  summary: Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made...
+- title: 'OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability...'
+  url: https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/
+  source: METR
+  source_url: https://metr.org
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-05T08:00:00Z'
+  summary: In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not....
 - title: '[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.'
   url: https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/
   source: Latent Space
@@ -9,86 +281,14 @@ items:
   source_tone: community
   published_at: '2026-12-05T02:53:58Z'
   summary: December 4, 2026 — Is this loss?
-- title: Dario Amodei disavowed AI handoverism. I don't believe him.
-  url: https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T02:46:28Z'
-  summary: Last week, Amodei rejected the idea that he, or Anthropic, supports handover. But this is a reasonable inference from his writing - and the much more explicit statements of other Anthropic leaders. AI handoverism - the...
-- title: Current AIs beat you on benchmarks
-  url: https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T02:35:17Z'
-  summary: Current AIs beat you on benchmarks. But trillions of copies of you running at 1000x speed may be capable of taking over. Therefore, I am skeptical of pacing proposals that rely on (rarely updated) benchmarks. These are...
-- title: '"[Drummer] hears [band] for the first time" is Great Entertainment'
-  url: https://www.lesswrong.com/posts/pLhrbJ6FYsJmoxRmq/drummer-hears-band-for-the-first-time-is-great-entertainment
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T02:24:26Z'
-  summary: 'Disclaimer: I may be typical-minding. Drumeo has a popular video series , where the video titles follow a format like "[Drummer] hears [band/song] for the first time". The basic premise of the series involves the host i...'
-- title: 7 possible labels to replace "Doomer"
-  url: https://www.lesswrong.com/posts/hCs3LvHjSYuKWpcKa/7-possible-labels-to-replace-doomer
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T02:17:37Z'
-  summary: Feel free to skip to the name suggestions It's long been noted that "doomer" is not a great name for those of us who think advanced AI poses an extreme risk to humanity and by default does not go well, therefore warrant...
-- title: Alignment might be hard for us and easy for them
-  url: https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T01:55:56Z'
-  summary: 'Here''s an argument I love but disagree with: if alignment is hard for us, it''s hard for AIs too. There might be a feedback loop that prevents an intelligence explosion, or at least slows it down. As AIs get smarter, the...'
-- title: Importing my Old Mail
-  url: https://www.lesswrong.com/posts/B8gTXsBdh9Dh79qGQ/importing-my-old-mail
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T01:41:00Z'
-  summary: I remember when Gmail was announced, on April Fools' Day 2004. I was a senior in high school, and it was the talk of the computer lab. Could they really offer a whole gigabyte of storage? Never delete email again? This...
-- title: LLMs don’t know who they are
-  url: https://www.lesswrong.com/posts/AhjXhuv9qBLKakgAR/llms-don-t-know-who-they-are
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-05T00:54:45Z'
-  summary: 'Epistemic status: Quick experimental results Tl;dr: Frontier LLMs don’t know which model they are. While they identify with their model family (e.g., ChatGPT or Claude), they don’t know their model tier (e.g., Haiku vs...'
-- title: Contra Alexander Wales on Humanoid Robots
-  url: https://www.lesswrong.com/posts/Rzwih2K7yqmoEr9XC/contra-alexander-wales-on-humanoid-robots
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-04T23:26:33Z'
-  summary: 'Famed rationalist-fiction author [1] Alexander Wales is bearish about humanoid robots : Will humanoid robots be a part of [the expansion of robotics in the next decade]? Probably. People like people-shaped things, so th...'
-- title: Detecting Steganographic Reasoning Capability via Transfer Learning Effects
-  url: https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-04T22:53:56Z'
-  summary: This work was done as part of the Meridian Visiting Researcher Programme and the MARS V AI Safety Research Fellowship , with funding from Coefficient Giving. All code, experimental results, and scripts to recreate the f...
-- title: Coherence of AI motivations
-  url: https://www.lesswrong.com/posts/w6ibJ8aCqQzN7xMGH/coherence-of-ai-motivations
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-04T22:34:12Z'
-  summary: 'Epistemic status: thinking and organizing my thoughts on this topic, not super confident in claims yet. Having a better understanding of coherence in motivations is important to understanding agents and the design space...'
+- title: 'CoRe: Jointly Learning Contextual Representations for Understanding and Generation'
+  url: https://machinelearning.apple.com/research/core-contextual-representations
+  source: Apple Machine Learning Research
+  source_url: https://machinelearning.apple.com
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-05T00:00:00Z'
+  summary: We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other...
 - title: Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture
   url: https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/
   source: NVIDIA Technical Blog
@@ -120,7 +320,7 @@ items:
   source_group: Personal Blogs and Newsletters
   source_tone: community
   published_at: '2026-12-04T18:24:42Z'
-  summary: When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the retur...
+  summary: When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...
 - title: How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models
   url: https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/
   source: NVIDIA Technical Blog
@@ -145,14 +345,6 @@ items:
   source_tone: industry
   published_at: '2026-12-04T15:50:52Z'
   summary: In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...
-- title: Monitor AWS Quick and Kiro usage and adoption across your organization
-  url: https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-04T15:47:36Z'
-  summary: AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, contro...
 - title: 'Ash: a leading Physical AI model built for the edge'
   url: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
   source: Hugging Face Blog
@@ -169,6 +361,14 @@ items:
   source_tone: safety
   published_at: '2026-12-04T15:11:24Z'
   summary: 'Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn''t really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robus...'
+- title: BAIR at NeurIPS 2026
+  url: https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/
+  source: BAIR Blog
+  source_url: https://bair.berkeley.edu/blog
+  source_group: Academic Labs
+  source_tone: community
+  published_at: '2026-12-04T09:00:00Z'
+  summary: --> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and st...
 - title: '[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!'
   url: https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
   source: Latent Space
@@ -184,7 +384,7 @@ items:
   source_group: Personal Blogs and Newsletters
   source_tone: community
   published_at: '2026-12-04T04:16:07Z'
-  summary: When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to...
+  summary: When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bas...
 - title: 'Welcome Qwen 4: Cutting-edge intelligence on-device'
   url: https://huggingface.co/blog/qwen4
   source: Hugging Face Blog
@@ -281,14 +481,6 @@ items:
   source_tone: safety
   published_at: '2026-12-03T16:46:24Z'
   summary: TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of...
-- title: Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo
-  url: https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T16:07:19Z'
-  summary: As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...
 - title: 'NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench'
   url: https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/
   source: NVIDIA Blog
@@ -313,6 +505,14 @@ items:
   source_tone: industry
   published_at: '2026-12-03T12:00:09Z'
   summary: Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.
+- title: 'Delete the Paper, Beat the Authors: Introducing FrontierCS 2'
+  url: https://bair.berkeley.edu/blog/2026/12/03/fcs2/
+  source: BAIR Blog
+  source_url: https://bair.berkeley.edu/blog
+  source_group: Academic Labs
+  source_tone: community
+  published_at: '2026-12-03T09:00:00Z'
+  summary: 'FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: w...'
 - title: '[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now'
   url: https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/
   source: Latent Space
@@ -329,14 +529,6 @@ items:
   source_tone: industry
   published_at: '2026-12-03T05:01:31Z'
   summary: ''
-- title: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant
-  url: https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-03T02:15:24Z'
-  summary: Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be...
 - title: Statistically Optimal and Near Linear Time Hypothesis Selection
   url: https://machinelearning.apple.com/research/optimal-hypothesis-selection
   source: Apple Machine Learning Research
@@ -417,14 +609,14 @@ items:
   source_tone: industry
   published_at: '2026-12-02T10:43:32Z'
   summary: ''
-- title: 'Delete the Paper, Beat the Authors: Introducing FrontierCS 2'
-  url: http://bair.berkeley.edu/blog/2026/12/02/fcs2/
+- title: 'How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference'
+  url: https://bair.berkeley.edu/blog/2026/12/02/peel/
   source: BAIR Blog
   source_url: https://bair.berkeley.edu/blog
   source_group: Academic Labs
   source_tone: community
   published_at: '2026-12-02T09:00:00Z'
-  summary: We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top thr...
+  summary: Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operat...
 - title: GLM-5.4 is now available on Mistral Cloud, on day zero.
   url: https://mistral.ai/news/glm-5-4/
   source: Mistral AI News
@@ -449,214 +641,22 @@ items:
   source_tone: industry
   published_at: '2026-12-02T01:19:00Z'
   summary: The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for huma...
-- title: '[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?'
-  url: https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-02T00:02:51Z'
-  summary: December 1, 2026 — Amazon, the open frontier lab?
-- title: Voice Code Bench joins the Open ASR Leaderboard
-  url: https://huggingface.co/blog/voice-code-bench
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-02T00:00:00Z'
-  summary: ''
-- title: 'NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’'
-  url: https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-01T23:13:57Z'
-  summary: “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almo...
-- title: 'NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents'
-  url: https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-01T22:23:50Z'
-  summary: Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise...
-- title: 'NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit'
-  url: https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-01T22:12:59Z'
-  summary: NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orb...
-- title: How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero
-  url: https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-01T20:18:12Z'
-  summary: Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9Q...
-- title: NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI
-  url: https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-01T18:00:22Z'
-  summary: Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model tra...
-- title: 'CellGemma: Predicting cell responses to help accelerate cancer research'
-  url: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
-  source: Google DeepMind Blog
-  source_url: https://deepmind.google/blog
-  source_group: Frontier Labs
-  source_tone: frontier
-  published_at: '2026-12-01T17:01:46Z'
-  summary: ''
-- title: Accurate scientific data curation and citation verification with Google Antigravity
-  url: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
-  source: Google DeepMind Blog
-  source_url: https://deepmind.google/blog
-  source_group: Frontier Labs
-  source_tone: frontier
-  published_at: '2026-12-01T16:58:29Z'
-  summary: New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
-- title: 'Harness Engineering Through Configuration: What VAKRA Taught CUGA'
-  url: https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-01T15:50:26Z'
-  summary: ''
-- title: 'Voxtral Transcribe 3: Under the hood.'
-  url: https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
-  source: Mistral AI News
-  source_url: https://mistral.ai/news
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-01T12:00:23Z'
-  summary: Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.
-- title: Takeaways from practicing incident investigation
-  url: https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/
-  source: METR
-  source_url: https://metr.org
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-01T08:00:00Z'
-  summary: 1. Summary METR has recently started investigating incidents at frontier AI companies. To practice conducting these investigations in a low-stakes setting, we at the model behavior team 1 decided to investigate some of...
-- title: 'State of Open Source on Hugging Face: Fall 2026'
-  url: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-11-30T22:15:02Z'
-  summary: ''
-- title: '[AINews] Situational Awareness: 2 years in to "The Decade Ahead"'
-  url: https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-11-30T22:02:40Z'
-  summary: November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.
-- title: Bringing climate risk into focus with GenFocal
-  url: https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/
-  source: Google Research Blog
-  source_url: https://research.google/blog
-  source_group: Frontier Labs
-  source_tone: frontier
-  published_at: '2026-11-30T19:25:53Z'
-  summary: Climate & Sustainability
-- title: Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI
-  url: https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-11-30T18:55:54Z'
-  summary: In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single...
-- title: Forgotten, or just hidden? Stress testing how AI models unlearn
-  url: https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/
-  source: Microsoft Research Blog
-  source_url: https://www.microsoft.com/en-us/research/blog
-  source_group: Frontier Labs
-  source_tone: frontier
-  published_at: '2026-11-30T17:00:54Z'
-  summary: When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers...
-- title: 'Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion'
-  url: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-11-30T15:10:01Z'
-  summary: ''
-- title: My recent talks on the state of post-training & open models
-  url: https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post
-  source: Interconnects
-  source_url: https://www.interconnects.ai
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-11-30T14:15:28Z'
-  summary: Some things I’ve spent a lot of time on in the last few months.
-- title: 'AutoFA: Towards Targeted AI Improvement'
-  url: https://huggingface.co/blog/nvidia/autofa
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-11-30T13:56:10Z'
-  summary: ''
-- title: 'Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method'
-  url: https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/
-  source: Import AI
-  source_url: https://jack-clark.net
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-11-30T13:31:36Z'
-  summary: Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robo...
-- title: Introducing Mistral Multimodal Embed
-  url: https://mistral.ai/news/mistral-multimodal-embed/
-  source: Mistral AI News
-  source_url: https://mistral.ai/news
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-11-30T12:00:18Z'
-  summary: Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.
-- title: Measuring AI Uplift on a Fixed Research Task
-  url: https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/
-  source: METR
-  source_url: https://metr.org
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-11-30T08:00:00Z'
-  summary: Summary We piloted a method for measuring researcher uplift by randomly assigning participants to different AI models while they all work on the same fixed task. In this pilot, participants used either Fable 5 or Opus 4...
-- title: On the Efficiency of Structured Pruning in Small Language Model Pretraining
-  url: https://machinelearning.apple.com/research/efficiency-structured-pruning
-  source: Apple Machine Learning Research
-  source_url: https://machinelearning.apple.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-11-30T00:00:00Z'
-  summary: Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an...
 unavailable_sources:
 - Anthropic Alignment Science
-- Goodfire Blog
-- Goodfire Research
 - CAIS Blog
+- Goodfire Blog
 - Hugging Face Daily Papers
+- OpenAI Alignment Research Blog
+- Goodfire Research
 - Anthropic Engineering
-- Stanford HAI News
-- Cohere Research
+- Apollo Research Blog
 - Anthropic Research
-- xAI News
 - MIT LINGO Blog
 - Import AI Substack
-- DeepLearning.AI - The Batch
-- Apollo Research Blog
+- Stanford HAI News
 - Amazon Science Blog
+- DeepLearning.AI - The Batch
+- Cohere Research
+- xAI News
 - Cohere Blog
-- OpenAI Alignment Research Blog
 - Meta AI Blog
