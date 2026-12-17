@@ -1,6 +1,342 @@
-updated_at: '2026-12-14T10:31:49.652688Z'
+updated_at: '2026-12-17T03:04:26.777053Z'
 window_days: 14
 items:
+- title: 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics
+  url: https://latent.space/p/dyno/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-17T02:22:56Z'
+  summary: What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics,...
+- title: Building planetary resilience against disease outbreaks
+  url: https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/
+  source: Google Research Blog
+  source_url: https://research.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-16T21:50:44Z'
+  summary: Earth AI
+- title: Build agentic customer research workflows with AWS Quick and Listen Labs
+  url: https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T20:36:31Z'
+  summary: Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step...
+- title: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+  url: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+  source: Google DeepMind Blog
+  source_url: https://deepmind.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-16T20:03:38Z'
+  summary: ''
+- title: How Sevii builds autonomous cyber defense agents with Amazon Bedrock
+  url: https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T19:53:32Z'
+  summary: Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores S...
+- title: 'Trust in Depth at work: Let agents do more, on your terms'
+  url: https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T16:43:51Z'
+  summary: AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how...
+- title: Advancing frontier cyber defense with Gemini Titanium
+  url: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+  source: Google DeepMind Blog
+  source_url: https://deepmind.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-16T16:00:35Z'
+  summary: ''
+- title: Hugging Face Memo Series
+  url: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T12:20:44Z'
+  summary: ''
+- title: '[AINews] GPT-6.3 Unshreds Paper and Shreds Minds'
+  url: https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-16T05:10:37Z'
+  summary: December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?
+- title: Build Your Next AI Project Using Open Models on NVIDIA Jetson
+  url: https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T02:12:10Z'
+  summary: Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...
+- title: 'tokenizers v1.0.0: Faster. Correct. Everywhere.'
+  url: https://huggingface.co/blog/tokenizers-v1-release
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T00:00:00Z'
+  summary: ''
+- title: 'PhotoPeel: Decomposing Photos into Multiple Layers'
+  url: https://machinelearning.apple.com/research/photopeel-layer-decomposition
+  source: Apple Machine Learning Research
+  source_url: https://machinelearning.apple.com
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-16T00:00:00Z'
+  summary: Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods th...
+- title: NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents
+  url: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T22:56:08Z'
+  summary: Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...
+- title: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
+  url: https://latent.space/p/harbor/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-15T21:51:03Z'
+  summary: How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...
+- title: Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills
+  url: https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T21:44:47Z'
+  summary: Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...
+- title: 'Google Research 2026: Asking bold questions, accelerating breakthroughs'
+  url: https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/
+  source: Google Research Blog
+  source_url: https://research.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-15T20:59:00Z'
+  summary: Algorithms & Theory
+- title: How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock
+  url: https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T20:43:18Z'
+  summary: Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and too...
+- title: Streaming Market Data at Scale with NVIDIA Holoscan Finance
+  url: https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T20:27:03Z'
+  summary: Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...
+- title: Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring
+  url: https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T19:38:01Z'
+  summary: 'Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them int...'
+- title: Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer
+  url: https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T19:22:56Z'
+  summary: Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrie...
+- title: 'Lyria 4: Evolving music generation into co-production'
+  url: https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+  source: Google DeepMind Blog
+  source_url: https://deepmind.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-15T18:01:30Z'
+  summary: ''
+- title: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+  url: https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T18:00:53Z'
+  summary: ''
+- title: How Gemini 4 is helping scientists accelerate their research
+  url: https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+  source: Google DeepMind Blog
+  source_url: https://deepmind.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-15T17:53:30Z'
+  summary: ''
+- title: 'When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick'
+  url: https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T16:39:10Z'
+  summary: 'Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what c...'
+- title: 'Harness engineering in practice: moving Deep Insight from development to production'
+  url: https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T16:34:45Z'
+  summary: 'Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares h...'
+- title: Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore
+  url: https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T16:32:34Z'
+  summary: Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reco...
+- title: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
+  url: https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T15:47:52Z'
+  summary: ''
+- title: Building Robust and Domain-Adapted Tabular Foundation Models
+  url: https://huggingface.co/blog/ibm-research/rad-tfm
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T15:13:08Z'
+  summary: ''
+- title: Can you trust Hugging Face downloads as a metric of success?
+  url: https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads
+  source: Interconnects
+  source_url: https://www.interconnects.ai
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-15T12:02:51Z'
+  summary: + a constant acceleration in local model adoption across 2026.
+- title: 'Gemini Decision 2: A frontier decision model'
+  url: https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+  source: Google DeepMind Blog
+  source_url: https://deepmind.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-15T09:55:26Z'
+  summary: ''
+- title: Measuring AI Abilities to Conceal and Detect Off Task Actions
+  url: https://metr.org/blog/2026-12-15-monitorability/
+  source: METR
+  source_url: https://metr.org
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-15T08:00:00Z'
+  summary: Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier A...
+- title: '[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use'
+  url: https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-15T07:03:53Z'
+  summary: December 14, 2026 — What changes when you and the model can use the same Mac at the same time?
+- title: 'Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB'
+  url: https://huggingface.co/blog/phonon-small
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T00:00:00Z'
+  summary: ''
+- title: 'Introducing Diffusers.js: local image, video and music generation in your browser'
+  url: https://huggingface.co/blog/diffusersjs
+  source: Hugging Face Blog
+  source_url: https://huggingface.co/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-15T00:00:00Z'
+  summary: ''
+- title: 'What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry'
+  url: https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-14T23:17:01Z'
+  summary: This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...
+- title: 'From pilot to production: What it takes to deploy AWS Quick at enterprise scale'
+  url: https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-14T20:02:11Z'
+  summary: 'After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions y...'
+- title: Small model edits can remove AI refusal behavior, but a training-based defense persists
+  url: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
+  source: Microsoft Research Blog
+  source_url: https://www.microsoft.com/en-us/research/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-14T17:01:03Z'
+  summary: The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against...
+- title: What Should Companies Invest in When AI Models Keep Getting Better?
+  url: https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/
+  source: NVIDIA Blog
+  source_url: https://blogs.nvidia.com
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-14T17:00:57Z'
+  summary: 'Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA plat...'
+- title: 'Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty'
+  url: https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek
+  source: Interconnects
+  source_url: https://www.interconnects.ai
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-14T13:46:03Z'
+  summary: The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo
+- title: BAIR at CDC 2026
+  url: https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/
+  source: BAIR Blog
+  source_url: https://bair.berkeley.edu/blog
+  source_group: Academic Labs
+  source_tone: community
+  published_at: '2026-12-14T09:00:00Z'
+  summary: The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30...
+- title: 'Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization'
+  url: https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/
+  source: BAIR Blog
+  source_url: https://bair.berkeley.edu/blog
+  source_group: Academic Labs
+  source_tone: community
+  published_at: '2026-12-14T08:00:00Z'
+  summary: 'Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neur...'
+- title: 'Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators'
+  url: https://bair.berkeley.edu/blog/2026/12/13/fdfo/
+  source: BAIR Blog
+  source_url: https://bair.berkeley.edu/blog
+  source_group: Academic Labs
+  source_tone: community
+  published_at: '2026-12-13T09:00:00Z'
+  summary: '/* Figures of this post. Captions use the blog''s caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } ....'
 - title: '[AINews] GPT-6.3 Astra: OpenAI''s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode'
   url: https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
   source: Latent Space
@@ -25,6 +361,14 @@ items:
   source_tone: industry
   published_at: '2026-12-11T22:36:00Z'
   summary: Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...
+- title: Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt
+  url: https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/
+  source: NVIDIA Technical Blog
+  source_url: https://developer.nvidia.com/blog
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-11T21:18:10Z'
+  summary: Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...
 - title: '10 years: From a landmark paper to one million AI eye screenings'
   url: https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/
   source: Google Research Blog
@@ -33,14 +377,6 @@ items:
   source_tone: frontier
   published_at: '2026-12-11T17:00:02Z'
   summary: Health & Bioscience
-- title: Introducing Claude Managed Agents for Amazon Bedrock (preview)
-  url: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-11T16:12:47Z'
-  summary: 'Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic''s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private...'
 - title: Easing power grid congestion
   url: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
   source: Google DeepMind Blog
@@ -89,14 +425,6 @@ items:
   source_tone: industry
   published_at: '2026-12-11T00:00:00Z'
   summary: ''
-- title: How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore
-  url: https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T22:29:27Z'
-  summary: Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, S...
 - title: 'Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special'
   url: https://latent.space/p/lovable/
   source: Latent Space
@@ -105,14 +433,6 @@ items:
   source_tone: community
   published_at: '2026-12-10T21:51:50Z'
   summary: Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fa...
-- title: Build conversational voice agents on WebRTC with Amazon IVS
-  url: https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T21:29:28Z'
-  summary: Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and con...
 - title: Develop NVIDIA OptiX Applications Faster with MockOptix
   url: https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/
   source: NVIDIA Technical Blog
@@ -121,46 +441,6 @@ items:
   source_tone: industry
   published_at: '2026-12-10T20:27:46Z'
   summary: AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...
-- title: How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory
-  url: https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T20:12:17Z'
-  summary: Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Ge...
-- title: The Open Data Behind Nemotron Models
-  url: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T19:15:09Z'
-  summary: ''
-- title: Track agent failures with continuous insights in Amazon Bedrock AgentCore
-  url: https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T19:11:01Z'
-  summary: Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so...
-- title: Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context
-  url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T18:52:09Z'
-  summary: Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog,...
-- title: Accelerate data preparation with the Amazon SageMaker AI optimizer
-  url: https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T17:09:29Z'
-  summary: 'Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring i...'
 - title: Accurate, robust transcription for real-world audio
   url: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
   source: Google DeepMind Blog
@@ -169,14 +449,6 @@ items:
   source_tone: frontier
   published_at: '2026-12-10T17:06:40Z'
   summary: ''
-- title: 'From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore'
-  url: https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T17:02:23Z'
-  summary: Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two g...
 - title: How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE
   url: https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/
   source: NVIDIA Technical Blog
@@ -193,14 +465,6 @@ items:
   source_tone: industry
   published_at: '2026-12-10T17:00:35Z'
   summary: Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Om...
-- title: How GUESS builds shoppable looks with Amazon Bedrock
-  url: https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T16:52:43Z'
-  summary: GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like "a date night outfit that sparkles" into complete, shoppable looks from its live catalog. This post describes the architectur...
 - title: Training the next Olmo with Google Cloud TPUs
   url: https://huggingface.co/blog/allenai/google-cloud-neurips
   source: Hugging Face Blog
@@ -225,14 +489,6 @@ items:
   source_tone: frontier
   published_at: '2026-12-10T13:59:25Z'
   summary: AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
-- title: 'QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU'
-  url: https://huggingface.co/blog/qvac/transcribepsy2
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T09:18:08Z'
-  summary: ''
 - title: '[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews'
   url: https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/
   source: Latent Space
@@ -249,30 +505,6 @@ items:
   source_tone: industry
   published_at: '2026-12-10T02:37:41Z'
   summary: The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...
-- title: Phonon TTS now speaks 15 languages
-  url: https://huggingface.co/blog/phonon-15-languages
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T00:00:00Z'
-  summary: ''
-- title: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations
-  url: https://huggingface.co/blog/evaleval-eu-ai-office
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T00:00:00Z'
-  summary: ''
-- title: Accelerating Color’s beta development with open models
-  url: https://huggingface.co/blog/color-speech
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-10T00:00:00Z'
-  summary: ''
 - title: 'Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks'
   url: https://machinelearning.apple.com/research/knack-sample-efficient-learning
   source: Apple Machine Learning Research
@@ -297,30 +529,6 @@ items:
   source_tone: industry
   published_at: '2026-12-10T00:00:00Z'
   summary: We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorith...
-- title: What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
-  url: https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-09T19:14:53Z'
-  summary: ''
-- title: Enable safe agentic payments through your agent with AgentCore payments
-  url: https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-09T17:59:42Z'
-  summary: Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observabili...
-- title: 'Agents That Wake Up: How CUGA Listens, Acts and Reports Back'
-  url: https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-09T17:04:49Z'
-  summary: ''
 - title: '[AINews] Nano Banana 3: Editability is All You Need'
   url: https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
   source: Latent Space
@@ -345,30 +553,6 @@ items:
   source_tone: frontier
   published_at: '2026-12-08T22:34:04Z'
   summary: Climate & Sustainability
-- title: Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell
-  url: https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-08T19:47:53Z'
-  summary: Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...
-- title: Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation
-  url: https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-08T18:23:10Z'
-  summary: Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...
-- title: Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP
-  url: https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-08T17:25:01Z'
-  summary: Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....
 - title: Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA
   url: https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/
   source: NVIDIA Blog
@@ -377,22 +561,6 @@ items:
   source_tone: industry
   published_at: '2026-12-08T16:12:03Z'
   summary: Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps tea...
-- title: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify
-  url: https://latent.space/p/apify/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-08T16:00:00Z'
-  summary: What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the...
-- title: How Web Time Travel Helps Post-Train Models in Forecasting
-  url: https://latent.space/p/time-travel/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-08T15:00:00Z'
-  summary: A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.
 - title: Nano Banana 3 brings precise creative control to your images
   url: https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
   source: Google DeepMind Blog
@@ -401,22 +569,14 @@ items:
   source_tone: frontier
   published_at: '2026-12-08T14:20:38Z'
   summary: ''
-- title: '[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report'
-  url: https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-08T04:26:52Z'
-  summary: December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.
-- title: Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency
-  url: https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-07T23:18:44Z'
-  summary: Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...
+- title: The Missing Link Between Evaluation Awareness and Behavior | FAR.AI
+  url: https://www.far.ai/blog/missing-link-evaluation-awareness-behavior
+  source: FAR.AI Blog
+  source_url: https://far.ai/blog
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-08T00:00:00Z'
+  summary: Dec 07, 2026 If AI models behave better when they know they're being evaluated, safety evaluations will overstate how safe they are. Across 17 models, we find most can tell what an evaluation wants, yet mostly don't act...
 - title: American Manufacturing Needs You, NVIDIA’s Suppliers Say
   url: https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/
   source: NVIDIA Blog
@@ -425,14 +585,6 @@ items:
   source_tone: industry
   published_at: '2026-12-07T23:05:46Z'
   summary: In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Roboti...
-- title: 🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs
-  url: https://latent.space/p/multiply/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-07T22:44:03Z'
-  summary: “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the ec...
 - title: NVIDIA Open Models Invite Researchers to Break Ground Across Fields
   url: https://blogs.nvidia.com/blog/neurips-open-models-research/
   source: NVIDIA Blog
@@ -489,176 +641,24 @@ items:
   source_tone: industry
   published_at: '2026-12-05T00:00:00Z'
   summary: We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other...
-- title: How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models
-  url: https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-04T17:49:28Z'
-  summary: When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...
-- title: 'Commitment tuning: Training reasoning models without annotated rationales'
-  url: https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/
-  source: Google Research Blog
-  source_url: https://research.google/blog
-  source_group: Frontier Labs
-  source_tone: frontier
-  published_at: '2026-12-04T16:05:00Z'
-  summary: General Science
-- title: Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization
-  url: https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/
-  source: NVIDIA Technical Blog
-  source_url: https://developer.nvidia.com/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-04T15:50:52Z'
-  summary: In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...
-- title: BAIR at NeurIPS 2026
-  url: https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/
-  source: BAIR Blog
-  source_url: https://bair.berkeley.edu/blog
-  source_group: Academic Labs
-  source_tone: community
-  published_at: '2026-12-04T09:00:00Z'
-  summary: --> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and st...
-- title: 'NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’'
-  url: https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T23:53:06Z'
-  summary: When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I...
-- title: 'Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid'
-  url: https://blogs.nvidia.com/blog/grid-data-centers/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T23:41:53Z'
-  summary: 'The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a...'
-- title: 'NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline'
-  url: https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T17:43:50Z'
-  summary: Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of qu...
-- title: 'Introducing MedGemma 2: Our most capable open model for health AI developers'
-  url: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
-  source: Google Research Blog
-  source_url: https://research.google/blog
-  source_group: Frontier Labs
-  source_tone: frontier
-  published_at: '2026-12-03T17:11:00Z'
-  summary: Generative AI
-- title: 'NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench'
-  url: https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T16:00:33Z'
-  summary: At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a...
-- title: Introducing Mistral Crash Dynamics.
-  url: https://mistral.ai/news/mistral-crash-dynamics/
-  source: Mistral AI News
-  source_url: https://mistral.ai/news
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T12:00:09Z'
-  summary: Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.
-- title: 'Delete the Paper, Beat the Authors: Introducing FrontierCS 2'
-  url: https://bair.berkeley.edu/blog/2026/12/03/fcs2/
-  source: BAIR Blog
-  source_url: https://bair.berkeley.edu/blog
-  source_group: Academic Labs
-  source_tone: community
-  published_at: '2026-12-03T09:00:00Z'
-  summary: 'FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: w...'
-- title: Statistically Optimal and Near Linear Time Hypothesis Selection
-  url: https://machinelearning.apple.com/research/optimal-hypothesis-selection
-  source: Apple Machine Learning Research
-  source_url: https://machinelearning.apple.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T00:00:00Z'
-  summary: "In hypothesis selection we are given n distributions q_1, â\x80¦, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) â\x89¤ Î± min_i TV(p, q_i) + Îµ. The factor..."
-- title: 'Points That Matter: Informative Point Selection for Training-Free Referring Segmentation'
-  url: https://machinelearning.apple.com/research/informative-point-selection
-  source: Apple Machine Learning Research
-  source_url: https://machinelearning.apple.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T00:00:00Z'
-  summary: A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, an...
-- title: 'HyperTransport: Amortized Conditioning of T2I Generative Models'
-  url: https://machinelearning.apple.com/research/hypertransport-amortized-conditioning
-  source: Apple Machine Learning Research
-  source_url: https://machinelearning.apple.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T00:00:00Z'
-  summary: As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability,...
-- title: 'FastFrames: Video Generation at Interactive Latency'
-  url: https://machinelearning.apple.com/research/fastframes-video-generation
-  source: Apple Machine Learning Research
-  source_url: https://machinelearning.apple.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-03T00:00:00Z'
-  summary: Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow...
-- title: Machine Agents Will Likely Become Digitally Self-Sufficient
-  url: https://intelligence.org/2026/12/02/machine-agents-will-likely-become-digitally-self-sufficient/
-  source: MIRI Blog
-  source_url: https://intelligence.org/blog
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-02T23:23:14Z'
-  summary: View the official memo here. It is sometimes suggested that a company or government could simply pull the plug on a rogue machine agent. But before 2028, there will likely be digitally self-sustaining agents that can op...
-- title: '‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year'
-  url: https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/
-  source: NVIDIA Blog
-  source_url: https://blogs.nvidia.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-02T21:58:18Z'
-  summary: In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at t...
-- title: 'Podcast #21: Amazon''s Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions'
-  url: https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model
-  source: Interconnects
-  source_url: https://www.interconnects.ai
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-02T19:56:47Z'
-  summary: Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.
-- title: 'Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding'
-  url: https://mistral.ai/news/keyrings-textorca-watermark/
-  source: Mistral AI News
-  source_url: https://mistral.ai/news
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-02T10:46:44Z'
-  summary: ''
 unavailable_sources:
 - LessWrong
 - Anthropic Alignment Science
 - AI Alignment Forum
-- Goodfire Research
 - Goodfire Blog
-- Hugging Face Daily Papers
+- Goodfire Research
 - CAIS Blog
-- Apollo Research Blog
+- Hugging Face Daily Papers
 - Anthropic Research
-- Stanford HAI News
 - Anthropic Engineering
+- Apollo Research Blog
 - MIT LINGO Blog
+- Stanford HAI News
 - Import AI Substack
-- Cohere Research
-- DeepLearning.AI - The Batch
 - xAI News
+- DeepLearning.AI - The Batch
+- Cohere Research
 - Amazon Science Blog
 - Cohere Blog
-- Meta AI Blog
 - OpenAI Alignment Research Blog
+- Meta AI Blog
