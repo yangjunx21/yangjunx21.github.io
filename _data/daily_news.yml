@@ -1,14 +1,182 @@
-updated_at: '2026-12-23T03:08:54.293949Z'
+updated_at: '2026-12-26T02:47:18.920487Z'
 window_days: 14
 items:
-- title: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]
-  url: https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and
+- title: I Will Pay You Up To $100 To Read My EA Forum Post on AI
+  url: https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai
   source: LessWrong
   source_url: https://www.lesswrong.com
   source_group: AI Safety and Governance
   source_tone: safety
-  published_at: '2026-12-23T00:45:09Z'
-  summary: 'Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessme...'
+  published_at: '2026-12-26T02:17:18Z'
+  summary: Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the holiday timing, the post received zero positive or negative engagement (no upvotes or d...
+- title: You Don’t Need Anthropics to Get Lazy Adam
+  url: https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-26T00:02:36Z'
+  summary: 'In Anthropic Bias: Observation Selection Effects in Science and Philosophy Nick Bostrom introduces a series of paradoxical thought experiments to disprove the Self-Sampling Assumption (SSA), the idea that we are sampled...'
+- title: The spirit of winter 2022
+  url: https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T20:14:55Z'
+  summary: I am a Ukrainian. There was a period, roughly one or two months before the Russian invasion, when I knew that the war was coming, when the probability of it was “yes”. Some intuitive part of me still refused to believe...
+- title: Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6
+  url: https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T19:09:03Z'
+  summary: On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model that was not intended for external release. While lookin...
+- title: 'METR at Anthropic: The Control Report'
+  url: https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T13:00:59Z'
+  summary: Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two reports. METR’s Ajeya Cotra calls this ‘the real deal.’ They had near employee-lev...
+- title: Good Luck Proving a Frontier Model Has Seen an Eval
+  url: https://www.lesswrong.com/posts/8qKC3JrkPXSN8cemz/good-luck-proving-a-frontier-model-has-seen-an-eval
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T09:59:02Z'
+  summary: Last couple months at NASK AI Safety Group we were working on efficient data contamination auditing method for models for which we only have black-box-level access (i.e. detecting whether a black-box model was trained o...
+- title: Socializing p(doom) and privatizing p(god)
+  url: https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T07:52:03Z'
+  summary: 'How good thoughts are crowded out of the AI safety commons. Epistemic status: High confidence on the described social dynamics, moderate confidence on there being no alternative explanations, low confidence on intervent...'
+- title: 'Intro to Modeling RSI, Part 1: Rising Effort, Falling Productivity'
+  url: https://www.lesswrong.com/posts/uArHfNkLidZPihM25/intro-to-modeling-rsi-part-1-rising-effort-falling
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T07:32:30Z'
+  summary: 'Why Quantitatively Model AI Progress? Discussions on AI timelines often revolve around a set of common talking points: how verifiable is AI capabilities research? Is high-quality data a key bottleneck, or can its creati...'
+- title: 'AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?'
+  url: https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T06:40:38Z'
+  summary: The much-discussed “AI as Normal Technology” essay (Narayanan and Kapoor, April 2025) lays out numerous predictions and recommendations about advanced AI, with many differences from what the authors call the “superintel...
+- title: Hosting My Own Comments
+  url: https://www.lesswrong.com/posts/MPvPeqWFAaet93Hmr/hosting-my-own-comments
+  source: LessWrong
+  source_url: https://www.lesswrong.com
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-25T03:40:52Z'
+  summary: One of my minor regrets with this blog has been fully outsourcing my comments. I do like the way commenting on social media platforms lowers the friction for many commenters and draws people into the discussion, but it...
+- title: The Death of Human Code Review? — Greptile CEO Daksh Gupta
+  url: https://latent.space/p/greptile/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-24T19:22:22Z'
+  summary: Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...
+- title: '[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines'
+  url: https://latent.space/p/ainews-agent-oversight/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-24T08:09:05Z'
+  summary: December 23, 2026 — How three labs supervise the agents helping build their next models.
+- title: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore
+  url: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-24T01:38:04Z'
+  summary: Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final al...
+- title: How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick
+  url: https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-23T23:54:25Z'
+  summary: HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider co...
+- title: 'Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI'
+  url: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-23T21:52:19Z'
+  summary: A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal "second brain" that runs on your calendar and email and...
+- title: '[Paper] Chain-of-Thought Controllability Evaluations are Underelicited'
+  url: https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability
+  source: Redwood Research Blog
+  source_url: https://blog.redwoodresearch.org
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-23T18:22:52Z'
+  summary: Developers should apply and report elicitation procedures for CoT controllability.
+- title: Centralize your dashboards in AWS Quick with agentic BI migration
+  url: https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/
+  source: AWS Machine Learning Blog
+  source_url: https://aws.amazon.com/blogs/machine-learning
+  source_group: AI Companies and Research Labs
+  source_tone: industry
+  published_at: '2026-12-23T16:21:50Z'
+  summary: BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migrati...
+- title: Transforming raw NMR spectra into precise molecular structures
+  url: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
+  source: Google Research Blog
+  source_url: https://research.google/blog
+  source_group: Frontier Labs
+  source_tone: frontier
+  published_at: '2026-12-23T15:21:10Z'
+  summary: General Science
+- title: OpenAI Best Practices for Persistent Mode, Skydive and Dots
+  url: https://latent.space/p/openai-agentic-modes/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-23T15:00:00Z'
+  summary: We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.
+- title: '[AINews] The $100M market for your company''s data'
+  url: https://latent.space/p/ainews-openhands-micro1/
+  source: Latent Space
+  source_url: https://www.latent.space
+  source_group: Personal Blogs and Newsletters
+  source_tone: community
+  published_at: '2026-12-23T07:44:11Z'
+  summary: December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.
+- title: My personal takes on METR’s alignment assessment of Anthropic models
+  url: https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of
+  source: AI Alignment Forum
+  source_url: https://www.alignmentforum.org
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-23T03:38:42Z'
+  summary: Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The...
+- title: My personal takes on METR’s alignment assessment of Anthropic models
+  url: https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment
+  source: Redwood Research Blog
+  source_url: https://blog.redwoodresearch.org
+  source_group: AI Safety and Governance
+  source_tone: safety
+  published_at: '2026-12-23T03:38:26Z'
+  summary: Today, METR released their reports on the state of alignment and control at Anthropic.
 - title: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]
   url: https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and
   source: AI Alignment Forum
@@ -17,22 +185,6 @@ items:
   source_tone: safety
   published_at: '2026-12-23T00:45:09Z'
   summary: 'Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessme...'
-- title: You can care about AI systems before knowing whether they're conscious
-  url: https://www.lesswrong.com/posts/uismuuDD64ZhmcTLJ/you-can-care-about-ai-systems-before-knowing-whether-they-re
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-23T00:07:42Z'
-  summary: 'Executive summary: I think we''re severely dropping the ball on understanding what current AI systems want, and we''re focusing too much on sentience or baseline happiness rather than on explicit preference satisfaction....'
-- title: Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]
-  url: https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T23:39:44Z'
-  summary: 'Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to foc...'
 - title: Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]
   url: https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment
   source: AI Alignment Forum
@@ -65,14 +217,6 @@ items:
   source_tone: industry
   published_at: '2026-12-22T22:45:37Z'
   summary: Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift...
-- title: 'Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks'
-  url: https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T22:33:56Z'
-  summary: Abstract [1] Detecting misaligned behavior is becoming increasingly challenging as AI systems scale in volume and complexity of action. As the ability to manually oversee such systems declines, the need for automated me...
 - title: Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore
   url: https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/
   source: AWS Machine Learning Blog
@@ -81,46 +225,6 @@ items:
   source_tone: industry
   published_at: '2026-12-22T21:40:14Z'
   summary: The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's poli...
-- title: 'Claude Opus 5.6 and Sonnet 5.6: The System Card'
-  url: https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T21:30:56Z'
-  summary: 'From the makers of Opus 5.5, Fable 5.2 and Model 7 , Anthropic is proud to present Opus 5.6 , formerly known as Model 6, alongside Sonnet 5.6. The headline pitch for Opus 5.6 is the standard one: Introducing the world’s...'
-- title: Gradient steering is necessary for deep alignment
-  url: https://www.lesswrong.com/posts/wLwm8EQ9t9F576wdW/gradient-steering-is-necessary-for-deep-alignment
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T21:27:20Z'
-  summary: Orient towards the sun, and the tree will grow to heaven. An upheld tree grows straight and stable. Saplings grow easily towards windows and warm lamps. But through the canopy, the sunlight is dim. The Tao is neither li...
-- title: Which arguments about digital consciousness convince frontier LLMs?
-  url: https://www.lesswrong.com/posts/jXrFWXqoQtNGgyWnr/which-arguments-about-digital-consciousness-convince
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T21:25:33Z'
-  summary: 'Tl;dr I ran a tournament in which frontier LLMs judged pairs of arguments about digital consciousness, then turned the results into a ranking, which you can see here: https://cf-debates.deklanw.workers.dev/ Computationa...'
-- title: Introducing Decision Assistants
-  url: https://www.lesswrong.com/posts/P9KEfWBATPKwwDxLN/introducing-decision-assistants
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T21:08:57Z'
-  summary: 'We trained models to predict the consequences of any action, in free-form natural language. Our Inkling post-train beats Opus and Neon at ~50x lower cost. Try it at decision-assistants.com. Paper: https://www.alphaxiv.o...'
-- title: Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacking
-  url: https://www.lesswrong.com/posts/ogyLkJ2ba9yCaEFxh/emergent-nudge-conditional-misalignment-from-on-policy-1
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T20:17:22Z'
-  summary: 'TL;DR: I trained GPT-4.1 with iterative DPO on a set of impossible coding problems and gameable natural language tasks, and found that the training induced emergent misalignment, including strategic behaviors like align...'
 - title: How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge
   url: https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/
   source: AWS Machine Learning Blog
@@ -137,22 +241,6 @@ items:
   source_tone: industry
   published_at: '2026-12-22T19:38:45Z'
   summary: Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agenti...
-- title: Now Is The Golden Age Of Purpose
-  url: https://www.lesswrong.com/posts/zryWamqgAFgTXxoCE/now-is-the-golden-age-of-purpose
-  source: LessWrong
-  source_url: https://www.lesswrong.com
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-22T18:19:25Z'
-  summary: An exercise in heartfelt futility. In this essay I want to engage and grapple with some questions around the interplay of craft and purpose , in a time when it's plausible that much or all of human activity could be aut...
-- title: 'Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore'
-  url: https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-22T16:48:34Z'
-  summary: The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, pac...
 - title: Embedding-free topic discovery in Google Shopping
   url: https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/
   source: Google Research Blog
@@ -225,14 +313,6 @@ items:
   source_tone: community
   published_at: '2026-12-21T21:30:00Z'
   summary: With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to p...
-- title: Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation
-  url: https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-21T21:20:55Z'
-  summary: Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judg...
 - title: Learning Continually from Inference Compute
   url: https://bair.berkeley.edu/blog/2026/12/21/population-serving/
   source: BAIR Blog
@@ -249,22 +329,6 @@ items:
   source_tone: community
   published_at: '2026-12-21T19:58:55Z'
   summary: How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans
-- title: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS
-  url: https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-21T19:58:28Z'
-  summary: Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.
-- title: Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore
-  url: https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
-  source: AWS Machine Learning Blog
-  source_url: https://aws.amazon.com/blogs/machine-learning
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-21T19:48:44Z'
-  summary: SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime...
 - title: 'MIRI Newsletter #128'
   url: https://intelligence.org/2026/12/21/miri-newsletter-128/
   source: MIRI Blog
@@ -409,14 +473,6 @@ items:
   source_tone: frontier
   published_at: '2026-12-18T08:00:00Z'
   summary: Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
-- title: '[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads'
-  url: https://latent.space/p/ainews-claude-conjectures/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-18T03:39:31Z'
-  summary: December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.
 - title: 'The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level'
   url: https://huggingface.co/blog/qwen4-harness-adapters
   source: Hugging Face Blog
@@ -497,22 +553,6 @@ items:
   source_tone: industry
   published_at: '2026-12-17T17:00:35Z'
   summary: Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Om...
-- title: Top 5 AI Software Development Trends of 2026
-  url: https://latent.space/p/top-5-ai-dev-trends-2026/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-17T15:00:00Z'
-  summary: Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!
-- title: The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain
-  url: https://latent.space/p/langchain-agents/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-17T14:07:52Z'
-  summary: Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A...
 - title: Mistral 5. Nano and Flash
   url: https://mistral.ai/news/mistral-5/
   source: Mistral AI News
@@ -521,14 +561,6 @@ items:
   source_tone: industry
   published_at: '2026-12-17T12:00:06Z'
   summary: ''
-- title: '[AINews] Gemini Titanium: frontier blue/red team cybersecurity'
-  url: https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/
-  source: Latent Space
-  source_url: https://www.latent.space
-  source_group: Personal Blogs and Newsletters
-  source_tone: community
-  published_at: '2026-12-17T08:45:17Z'
-  summary: December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.
 - title: Open-Source Agent Evaluation Platform
   url: https://metr.org/blog/2026-12-17-hawk/
   source: METR
@@ -609,54 +641,22 @@ items:
   source_tone: frontier
   published_at: '2026-12-16T16:00:35Z'
   summary: ''
-- title: Hugging Face Memo Series
-  url: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-16T12:20:44Z'
-  summary: ''
-- title: Current Research Threads in Agent Foundations at Resolution
-  url: https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution
-  source: AI Alignment Forum
-  source_url: https://www.alignmentforum.org
-  source_group: AI Safety and Governance
-  source_tone: safety
-  published_at: '2026-12-16T01:19:29Z'
-  summary: Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had infor...
-- title: 'tokenizers v1.0.0: Faster. Correct. Everywhere.'
-  url: https://huggingface.co/blog/tokenizers-v1-release
-  source: Hugging Face Blog
-  source_url: https://huggingface.co/blog
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-16T00:00:00Z'
-  summary: ''
-- title: 'PhotoPeel: Decomposing Photos into Multiple Layers'
-  url: https://machinelearning.apple.com/research/photopeel-layer-decomposition
-  source: Apple Machine Learning Research
-  source_url: https://machinelearning.apple.com
-  source_group: AI Companies and Research Labs
-  source_tone: industry
-  published_at: '2026-12-16T00:00:00Z'
-  summary: Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods th...
 unavailable_sources:
 - Anthropic Alignment Science
 - Anthropic Research
 - Anthropic Engineering
-- Hugging Face Daily Papers
-- Goodfire Blog
 - CAIS Blog
 - Goodfire Research
+- Hugging Face Daily Papers
+- Goodfire Blog
 - MIT LINGO Blog
 - Import AI Substack
+- Apollo Research Blog
 - DeepLearning.AI - The Batch
 - Stanford HAI News
 - xAI News
-- Apollo Research Blog
 - Cohere Research
 - OpenAI Alignment Research Blog
+- Amazon Science Blog
 - Cohere Blog
 - Meta AI Blog
-- Amazon Science Blog
